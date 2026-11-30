@@ -1,0 +1,866 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Dra. Luciana Donadel | Odontologia Especializada em Lages/SC</title>
+<meta name="description" content="Dra. Luciana Donadel, cirurgiã-dentista em Lages/SC. Odontologia especializada, harmonização facial e odontopediatria com delicadeza e sofisticação, Odontologia Especializada | Saúde, Estética e Bem-estar, Harmonização Facial, Beleza, Equilíbrio e Naturalidade, Odontopediatria, Cuidado Odontológico Infantil, Clínica Odontológica, Odontologia, Harmonização Facial e Odontopediatria.">
+<link rel="icon" type="image/jpeg" href="https://i.ibb.co/N6dqnYTX/logomarca.jpg">
+<link rel="apple-touch-icon" href="https://i.ibb.co/N6dqnYTX/logomarca.jpg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400&family=Montserrat:wght@300;400;500;600&family=Great+Vibes&display=swap" rel="stylesheet">
+<style>
+:root{
+  --rose:#E8B4BC;
+  --rose-deep:#B76E79;
+  --gold:#C9A45C;
+  --gold-dark:#8E6A34;
+  --cream:#FBF6F1;
+  --white:#FFFFFF;
+  --ink:#1E1B1C;
+  --tan:#B99D85;
+  --tan-light:#C9B09A;
+  --muted:#6F6463;
+  --radius:18px;
+  --shadow:0 12px 40px -18px rgba(92,58,48,.35);
+  --shadow-soft:0 6px 24px -12px rgba(92,58,48,.25);
+  --serif:'Cormorant Garamond',Georgia,serif;
+  --sans:'Montserrat',system-ui,sans-serif;
+  --ease:cubic-bezier(.22,.61,.36,1);
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;scroll-padding-top:90px}
+body{font-family:var(--sans);font-weight:300;color:var(--ink);background:var(--cream);line-height:1.7;overflow-x:hidden;-webkit-font-smoothing:antialiased}
+img{max-width:100%;display:block}
+a{color:inherit;text-decoration:none}
+button{font:inherit;cursor:pointer;border:none;background:none;color:inherit}
+:focus-visible{outline:2px solid var(--gold);outline-offset:3px;border-radius:6px}
+.container{width:min(1140px,92%);margin-inline:auto}
+.section{padding:clamp(72px,10vw,130px) 0;position:relative}
+.eyebrow{font-family:var(--sans);font-size:.72rem;letter-spacing:.32em;text-transform:uppercase;color:var(--rose-deep);font-weight:500;display:inline-flex;align-items:center;gap:.8rem}
+.eyebrow::before,.eyebrow::after{content:"";width:28px;height:1px;background:var(--gold)}
+.eyebrow.left::after{display:none}
+.title{font-family:var(--serif);font-weight:500;font-size:clamp(2.2rem,5vw,3.4rem);line-height:1.1;color:var(--ink);margin-top:.6rem}
+.title em{font-style:italic;color:var(--rose-deep);font-weight:400}
+.lead{color:var(--muted);max-width:60ch;margin-top:1rem}
+.script{font-family:'Great Vibes',cursive;color:var(--gold);font-size:1.8rem;line-height:1}
+.divider{display:flex;align-items:center;justify-content:center;gap:.8rem;margin:1.4rem auto;color:var(--gold)}
+.divider::before,.divider::after{content:"";height:1px;width:70px;background:linear-gradient(90deg,transparent,var(--gold))}
+.divider::after{background:linear-gradient(270deg,transparent,var(--gold))}
+.divider svg{width:18px;height:18px}
+
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:.6rem;padding:.95rem 2rem;border-radius:999px;font-size:.78rem;letter-spacing:.2em;text-transform:uppercase;font-weight:500;transition:transform .35s var(--ease),box-shadow .35s var(--ease),background .35s,color .35s;white-space:nowrap}
+.btn:active{transform:scale(.97)}
+.btn-primary{background:linear-gradient(135deg,var(--rose-deep),#9C5863);color:var(--white);box-shadow:0 10px 26px -10px rgba(183,110,121,.7)}
+.btn-primary:hover{transform:translateY(-2px);box-shadow:0 16px 30px -10px rgba(183,110,121,.8)}
+.btn-ghost{border:1px solid var(--gold);color:var(--gold-dark);background:transparent}
+.btn-ghost:hover{background:var(--gold);color:var(--white)}
+.btn svg{width:16px;height:16px}
+
+/* HEADER */
+.header{position:fixed;inset:0 0 auto 0;z-index:100;transition:background .4s,box-shadow .4s,padding .4s;padding:.9rem 0}
+.header.scrolled{background:rgba(251,246,241,.92);backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px);box-shadow:0 8px 30px -18px rgba(30,27,28,.35);padding:.6rem 0}
+.header-inner{display:flex;align-items:center;justify-content:space-between;gap:1rem}
+.brand{display:flex;align-items:center;gap:.8rem}
+.brand-logo{height:58px;width:auto;border-radius:12px;box-shadow:var(--shadow-soft);transition:height .4s var(--ease)}
+.header.scrolled .brand-logo{height:48px}
+.brand-text{font-family:var(--serif);font-size:1.15rem;letter-spacing:.08em;line-height:1.1;color:var(--ink)}
+.brand-text small{display:block;font-family:var(--sans);font-size:.6rem;letter-spacing:.3em;color:var(--rose-deep);font-weight:500;margin-top:2px}
+.nav{display:flex;align-items:center;gap:2.2rem}
+.nav a{position:relative;font-size:.74rem;letter-spacing:.2em;text-transform:uppercase;font-weight:400;padding:.4rem 0;color:var(--ink);transition:color .3s}
+.nav a::after{content:"";position:absolute;left:0;bottom:-2px;width:0;height:1px;background:var(--gold);transition:width .4s var(--ease)}
+.nav a:hover,.nav a.active{color:var(--rose-deep)}
+.nav a:hover::after,.nav a.active::after{width:100%}
+.nav-cta{padding:.7rem 1.4rem!important;background:var(--rose-deep);color:var(--white)!important;border-radius:999px}
+.nav-cta::after{display:none!important}
+.nav-cta:hover{background:#9C5863!important}
+.menu-toggle{display:none;width:44px;height:44px;border-radius:50%;background:var(--white);box-shadow:var(--shadow-soft);position:relative;z-index:110}
+.menu-toggle span{position:absolute;left:50%;width:20px;height:1.5px;background:var(--ink);transform:translateX(-50%);transition:transform .4s var(--ease),opacity .3s}
+.menu-toggle span:nth-child(1){top:16px}
+.menu-toggle span:nth-child(2){top:22px}
+.menu-toggle span:nth-child(3){top:28px}
+.menu-toggle[aria-expanded="true"] span:nth-child(1){top:22px;transform:translateX(-50%) rotate(45deg)}
+.menu-toggle[aria-expanded="true"] span:nth-child(2){opacity:0}
+.menu-toggle[aria-expanded="true"] span:nth-child(3){top:22px;transform:translateX(-50%) rotate(-45deg)}
+
+/* HERO */
+.hero{min-height:100vh;min-height:100svh;display:grid;align-items:center;background:radial-gradient(ellipse at 20% 10%,#CDB49E 0%,transparent 55%),linear-gradient(180deg,#C2A88F 0%,var(--tan) 60%,#B09380 100%);position:relative;overflow:hidden;padding:120px 0 80px}
+.hero::before{content:"";position:absolute;inset:0;background:url("https://i.ibb.co/N6dqnYTX/logomarca.jpg") center/cover no-repeat;opacity:.05;mix-blend-mode:overlay;pointer-events:none}
+.hero-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:clamp(2rem,5vw,4rem);align-items:center;position:relative;z-index:1}
+.hero-copy h1{font-family:var(--serif);font-weight:500;font-size:clamp(2.6rem,6vw,4.6rem);line-height:1.02;color:var(--white);text-shadow:0 2px 20px rgba(92,58,48,.25)}
+.hero-copy h1 em{color:#FFF3E6;font-weight:400}
+.hero-copy .eyebrow{color:#FFF3E6}
+.hero-copy .eyebrow::before,.hero-copy .eyebrow::after{background:#F3DFB8}
+.hero-copy p{color:#FBF1E8;max-width:46ch;margin-top:1.2rem;font-size:1rem}
+.hero-tags{display:flex;flex-wrap:wrap;gap:.6rem;margin-top:1.6rem}
+.hero-tags span{font-size:.68rem;letter-spacing:.18em;text-transform:uppercase;padding:.5rem 1rem;border:1px solid rgba(255,255,255,.55);border-radius:999px;color:var(--white);background:rgba(255,255,255,.08);backdrop-filter:blur(4px)}
+.hero-actions{display:flex;flex-wrap:wrap;gap:1rem;margin-top:2.2rem}
+.hero-actions .btn-ghost{color:var(--white);border-color:rgba(255,255,255,.8)}
+.hero-actions .btn-ghost:hover{background:var(--white);color:var(--gold-dark)}
+
+.slider{position:relative;width:min(420px,100%);margin-inline:auto;aspect-ratio:4/5;border-radius:240px 240px var(--radius) var(--radius);overflow:hidden;box-shadow:0 30px 60px -25px rgba(60,35,28,.55);border:6px solid rgba(255,255,255,.85);background:var(--rose)}
+.slide{position:absolute;inset:0;opacity:0;transition:opacity 1s var(--ease),transform 1.4s var(--ease);transform:scale(1.06)}
+.slide.active{opacity:1;transform:scale(1)}
+.slide img{width:100%;height:100%;object-fit:cover;object-position:center 20%}
+.slider-dots{position:absolute;bottom:16px;left:50%;transform:translateX(-50%);display:flex;gap:8px;z-index:2}
+.slider-dots button{width:8px;height:8px;border-radius:50%;background:rgba(255,255,255,.55);transition:all .4s var(--ease)}
+.slider-dots button.active{width:26px;border-radius:99px;background:var(--white)}
+.slider-arrow{position:absolute;top:50%;transform:translateY(-50%);width:42px;height:42px;border-radius:50%;background:rgba(255,255,255,.85);color:var(--ink);display:grid;place-items:center;z-index:2;box-shadow:var(--shadow-soft);transition:background .3s,transform .3s}
+.slider-arrow:hover{background:var(--white);transform:translateY(-50%) scale(1.06)}
+.slider-arrow.prev{left:12px}.slider-arrow.next{right:12px}
+.slider-arrow svg{width:16px;height:16px}
+.hero-frame{position:absolute;inset:-18px;border:1px solid rgba(255,255,255,.5);border-radius:260px 260px 28px 28px;pointer-events:none}
+.hero-wrap{position:relative;padding:18px}
+.scroll-hint{position:absolute;bottom:24px;left:50%;transform:translateX(-50%);color:var(--white);font-size:.6rem;letter-spacing:.3em;text-transform:uppercase;display:flex;flex-direction:column;align-items:center;gap:.5rem;opacity:.85;z-index:1}
+.scroll-hint span{width:1px;height:40px;background:linear-gradient(var(--white),transparent);animation:drop 2s infinite}
+@keyframes drop{0%{transform:scaleY(0);transform-origin:top}50%{transform:scaleY(1);transform-origin:top}51%{transform-origin:bottom}100%{transform:scaleY(0);transform-origin:bottom}}
+
+/* ABOUT */
+.about{background:var(--white)}
+.about-grid{display:grid;grid-template-columns:.9fr 1.1fr;gap:clamp(2.5rem,6vw,5rem);align-items:center}
+.about-media{position:relative}
+.about-media .photo{border-radius:var(--radius);overflow:hidden;box-shadow:var(--shadow);aspect-ratio:4/5;background:var(--cream)}
+.about-media img{width:100%;height:100%;object-fit:cover;object-position:center top}
+.about-media::before{content:"";position:absolute;top:-16px;left:-16px;width:60%;height:60%;border:1px solid var(--gold);border-radius:var(--radius);z-index:-1}
+.about-badge{position:absolute;right:-18px;bottom:36px;background:var(--cream);padding:1.1rem 1.4rem;border-radius:16px;box-shadow:var(--shadow);text-align:center;border:1px solid rgba(201,164,92,.35)}
+.about-badge strong{display:block;font-family:var(--serif);font-size:2rem;font-weight:500;color:var(--rose-deep);line-height:1}
+.about-badge span{font-size:.62rem;letter-spacing:.2em;text-transform:uppercase;color:var(--muted)}
+.about-copy p{color:var(--muted);margin-top:1.1rem}
+.about-copy .signature{font-family:'Great Vibes',cursive;font-size:2.6rem;color:var(--gold-dark);margin-top:1.4rem;line-height:1}
+.checks{list-style:none;display:grid;grid-template-columns:1fr 1fr;gap:.9rem 1.2rem;margin-top:1.8rem}
+.checks li{display:flex;gap:.7rem;align-items:flex-start;font-size:.9rem;color:var(--ink)}
+.checks svg{flex:0 0 18px;width:18px;height:18px;color:var(--gold);margin-top:3px}
+
+/* TREATMENTS */
+.treat{background:linear-gradient(180deg,var(--cream),#F7EDE4)}
+.treat-head{text-align:center;max-width:680px;margin-inline:auto}
+.treat-head .lead{margin-inline:auto}
+.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:1.6rem;margin-top:3.5rem}
+.card{background:var(--white);border-radius:var(--radius);padding:2rem 1.8rem;box-shadow:var(--shadow-soft);border:1px solid rgba(201,164,92,.18);transition:transform .5s var(--ease),box-shadow .5s var(--ease);position:relative;overflow:hidden;display:flex;flex-direction:column}
+.card::after{content:"";position:absolute;inset:auto 0 0 0;height:3px;background:linear-gradient(90deg,transparent,var(--gold),transparent);transform:scaleX(0);transition:transform .6s var(--ease)}
+.card:hover{transform:translateY(-6px);box-shadow:var(--shadow)}
+.card:hover::after{transform:scaleX(1)}
+.icon{width:58px;height:58px;border-radius:50%;display:grid;place-items:center;background:linear-gradient(135deg,#FBF1EC,#F3DCE0);color:var(--rose-deep);margin-bottom:1.3rem;transition:transform .5s var(--ease)}
+.card:hover .icon{transform:rotate(-8deg) scale(1.05)}
+.icon svg{width:26px;height:26px;fill:none;stroke:currentColor;stroke-width:1.2;stroke-linecap:round;stroke-linejoin:round}
+.card h3{font-family:var(--serif);font-weight:600;font-size:1.55rem;line-height:1.15}
+.card p{color:var(--muted);font-size:.9rem;margin-top:.6rem}
+.card-more{margin-top:1.2rem;display:none}
+.card.open .card-more{display:block;animation:fade .5s var(--ease)}
+@keyframes fade{from{opacity:0;transform:translateY(-6px)}to{opacity:1;transform:none}}
+.card-more ul{list-style:none;font-size:.85rem;color:var(--ink);border-top:1px solid rgba(201,164,92,.35);padding-top:.9rem}
+.card-more li{padding:.3rem 0 .3rem 1.2rem;position:relative}
+.card-more li::before{content:"";position:absolute;left:0;top:.85rem;width:6px;height:1px;background:var(--rose-deep)}
+.toggle{margin-top:auto;padding-top:1.2rem;font-size:.7rem;letter-spacing:.2em;text-transform:uppercase;color:var(--rose-deep);display:inline-flex;align-items:center;gap:.5rem;align-self:flex-start;font-weight:500}
+.toggle svg{width:14px;height:14px;transition:transform .4s var(--ease)}
+.card.open .toggle svg{transform:rotate(180deg)}
+.card-photo{height:150px;margin:-2rem -1.8rem 1.4rem;border-radius:var(--radius) var(--radius) 0 0;overflow:hidden}
+.card-photo img{width:100%;height:100%;object-fit:cover;transition:transform 1s var(--ease)}
+.card:hover .card-photo img{transform:scale(1.07)}
+
+/* GALLERY */
+.gallery{background:var(--white)}
+.gallery-head{display:flex;justify-content:space-between;align-items:flex-end;flex-wrap:wrap;gap:1.5rem;margin-bottom:3rem}
+.masonry{columns:3 260px;column-gap:1.2rem}
+.g-item{break-inside:avoid;margin-bottom:1.2rem;border-radius:16px;overflow:hidden;position:relative;cursor:zoom-in;box-shadow:var(--shadow-soft);background:var(--cream);display:block;width:100%}
+.g-item img{width:100%;height:auto;transition:transform 1s var(--ease),filter .6s;min-height:180px;object-fit:cover}
+.g-item:hover img{transform:scale(1.05);filter:saturate(1.05)}
+.g-item::after{content:"+";position:absolute;inset:0;display:grid;place-items:center;font-family:var(--serif);font-size:2.5rem;color:var(--white);background:linear-gradient(transparent,rgba(92,58,48,.45));opacity:0;transition:opacity .5s}
+.g-item:hover::after{opacity:1}
+.g-item.tall img{aspect-ratio:3/4;object-fit:cover}
+.g-item.wide img{aspect-ratio:4/3;object-fit:cover}
+.g-item.sq img{aspect-ratio:1/1;object-fit:cover}
+.lightbox{position:fixed;inset:0;background:rgba(30,27,28,.92);display:flex;align-items:center;justify-content:center;z-index:300;opacity:0;visibility:hidden;transition:opacity .4s,visibility .4s;padding:20px}
+.lightbox.open{opacity:1;visibility:visible}
+.lightbox img{max-width:min(960px,100%);max-height:86vh;border-radius:14px;box-shadow:0 30px 80px -20px #000;transform:scale(.96);transition:transform .5s var(--ease)}
+.lightbox.open img{transform:scale(1)}
+.lb-btn{position:absolute;width:48px;height:48px;border-radius:50%;background:rgba(255,255,255,.12);color:var(--white);display:grid;place-items:center;transition:background .3s}
+.lb-btn:hover{background:rgba(255,255,255,.25)}
+.lb-btn svg{width:20px;height:20px}
+.lb-close{top:20px;right:20px}.lb-prev{left:20px;top:50%;transform:translateY(-50%)}.lb-next{right:20px;top:50%;transform:translateY(-50%)}
+
+/* FAQ / DIFERENCIAIS */
+.diff{background:linear-gradient(135deg,#C2A68E,var(--tan));color:var(--white);position:relative;overflow:hidden}
+.diff .title{color:var(--white)}
+.diff .title em{color:#FFF0DC}
+.diff .eyebrow{color:#FFF0DC}
+.diff .eyebrow::before,.diff .eyebrow::after{background:#F3DFB8}
+.diff-grid{display:grid;grid-template-columns:1fr 1fr;gap:clamp(2.5rem,6vw,5rem);align-items:start}
+.pillars{display:grid;gap:1.2rem;margin-top:2rem}
+.pillar{display:flex;gap:1.1rem;padding:1.3rem 1.4rem;border:1px solid rgba(255,255,255,.3);border-radius:var(--radius);background:rgba(255,255,255,.07);backdrop-filter:blur(4px);transition:background .4s,transform .4s var(--ease)}
+.pillar:hover{background:rgba(255,255,255,.14);transform:translateX(6px)}
+.pillar svg{flex:0 0 26px;width:26px;height:26px;stroke:#FFF0DC;fill:none;stroke-width:1.2}
+.pillar h4{font-family:var(--serif);font-size:1.3rem;font-weight:600}
+.pillar p{font-size:.88rem;color:#FBF1E8;opacity:.95}
+.faq{display:grid;gap:.8rem}
+.faq-item{background:var(--white);border-radius:14px;color:var(--ink);overflow:hidden;box-shadow:var(--shadow-soft)}
+.faq-q{width:100%;display:flex;justify-content:space-between;align-items:center;gap:1rem;padding:1.2rem 1.4rem;text-align:left;font-family:var(--serif);font-size:1.2rem;font-weight:600;color:var(--ink)}
+.faq-q i{flex:0 0 28px;height:28px;border-radius:50%;border:1px solid var(--gold);position:relative;transition:transform .4s var(--ease),background .4s}
+.faq-q i::before,.faq-q i::after{content:"";position:absolute;left:50%;top:50%;width:10px;height:1px;background:var(--gold-dark);transform:translate(-50%,-50%)}
+.faq-q i::after{transform:translate(-50%,-50%) rotate(90deg);transition:transform .4s var(--ease)}
+.faq-item.open .faq-q i{background:var(--gold)}
+.faq-item.open .faq-q i::before,.faq-item.open .faq-q i::after{background:var(--white)}
+.faq-item.open .faq-q i::after{transform:translate(-50%,-50%) rotate(0)}
+.faq-a{display:grid;grid-template-rows:0fr;transition:grid-template-rows .5s var(--ease)}
+.faq-a>div{overflow:hidden}
+.faq-a p{padding:0 1.4rem;color:var(--muted);font-size:.92rem;opacity:0;transition:opacity .4s,padding .4s}
+.faq-item.open .faq-a{grid-template-rows:1fr}
+.faq-item.open .faq-a p{padding:0 1.4rem 1.3rem;opacity:1}
+
+/* CONTACT */
+.contact{background:var(--cream)}
+.contact-grid{display:grid;grid-template-columns:.85fr 1.15fr;gap:clamp(2rem,5vw,4rem);align-items:start}
+.info-list{list-style:none;margin-top:2rem;display:grid;gap:1.2rem}
+.info-list li{display:flex;gap:1rem;align-items:flex-start}
+.info-list .icon{margin:0;flex:0 0 52px;width:52px;height:52px}
+.info-list .icon svg{width:22px;height:22px}
+.info-list strong{display:block;font-family:var(--serif);font-size:1.2rem;font-weight:600}
+.info-list span{font-size:.9rem;color:var(--muted)}
+.info-list a:hover{color:var(--rose-deep)}
+.form{background:var(--white);border-radius:24px;padding:clamp(1.8rem,4vw,2.8rem);box-shadow:var(--shadow);border:1px solid rgba(201,164,92,.2);display:grid;gap:1.2rem}
+.form-row{display:grid;grid-template-columns:1fr 1fr;gap:1.2rem}
+.field{position:relative;display:flex;flex-direction:column}
+.field label{font-size:.66rem;letter-spacing:.2em;text-transform:uppercase;color:var(--muted);margin-bottom:.4rem;font-weight:500;transition:color .3s}
+.field input,.field select,.field textarea{font:inherit;font-size:.95rem;color:var(--ink);background:var(--cream);border:1px solid transparent;border-radius:12px;padding:.9rem 1rem;transition:border-color .3s,box-shadow .3s,background .3s;width:100%}
+.field textarea{min-height:120px;resize:vertical}
+.field input:focus,.field select:focus,.field textarea:focus{outline:none;border-color:var(--gold);background:var(--white);box-shadow:0 0 0 4px rgba(201,164,92,.18)}
+.field:focus-within label{color:var(--rose-deep)}
+.field .err{font-size:.72rem;color:#B5474F;margin-top:.35rem;min-height:0;display:none}
+.field.invalid input,.field.invalid select,.field.invalid textarea{border-color:#D98089;background:#FFF6F6}
+.field.invalid .err{display:block;animation:fade .4s}
+.form .btn{justify-self:start}
+.form-note{font-size:.78rem;color:var(--muted)}
+.form-success{display:none;text-align:center;padding:1rem;border-radius:12px;background:#F8EEF0;color:var(--rose-deep);font-size:.9rem}
+.form-success.show{display:block;animation:fade .5s}
+
+/* FOOTER */
+.footer{background:var(--ink);color:#E9DDD3;padding:4.5rem 0 2rem;position:relative}
+.footer::before{content:"";position:absolute;top:0;left:50%;transform:translateX(-50%);width:min(560px,80%);height:1px;background:linear-gradient(90deg,transparent,var(--gold),transparent)}
+.footer-grid{display:grid;grid-template-columns:1.2fr 1fr 1fr;gap:2.5rem;align-items:start}
+.footer .brand-logo{height:76px;box-shadow:none}
+.footer .brand-text{color:var(--white)}
+.footer .brand-text small{color:var(--rose)}
+.footer p{font-size:.88rem;color:#B9AEA7;margin-top:1rem;max-width:36ch}
+.footer h5{font-family:var(--serif);font-size:1.25rem;font-weight:600;color:var(--white);margin-bottom:1rem}
+.footer ul{list-style:none;display:grid;gap:.6rem;font-size:.88rem}
+.footer ul a{color:#B9AEA7;transition:color .3s}
+.footer ul a:hover{color:var(--rose)}
+.socials{display:flex;gap:.7rem;margin-top:1.4rem}
+.socials a{width:42px;height:42px;border-radius:50%;border:1px solid rgba(201,164,92,.5);display:grid;place-items:center;color:var(--gold);transition:all .4s var(--ease)}
+.socials a:hover{background:var(--gold);color:var(--ink);transform:translateY(-3px)}
+.socials svg{width:18px;height:18px;fill:none;stroke:currentColor;stroke-width:1.5;stroke-linecap:round;stroke-linejoin:round}
+.copy{margin-top:3.5rem;padding-top:1.6rem;border-top:1px solid rgba(255,255,255,.08);display:flex;justify-content:space-between;flex-wrap:wrap;gap:1rem;font-size:.75rem;color:#8E837D;letter-spacing:.05em}
+
+/* FLOATING */
+.wa-float{position:fixed;right:20px;bottom:20px;width:60px;height:60px;border-radius:50%;background:linear-gradient(135deg,var(--rose-deep),#9C5863);color:var(--white);display:grid;place-items:center;box-shadow:0 14px 30px -10px rgba(156,88,99,.7);z-index:90;transition:transform .4s var(--ease)}
+.wa-float:hover{transform:translateY(-4px) scale(1.04)}
+.wa-float svg{width:26px;height:26px;fill:currentColor}
+.wa-float::before{content:"";position:absolute;inset:-6px;border-radius:50%;border:1px solid var(--rose-deep);animation:pulse 2.6s infinite;opacity:0}
+@keyframes pulse{0%{transform:scale(.9);opacity:.8}100%{transform:scale(1.35);opacity:0}}
+.to-top{position:fixed;left:20px;bottom:20px;width:46px;height:46px;border-radius:50%;background:var(--white);color:var(--rose-deep);box-shadow:var(--shadow-soft);display:grid;place-items:center;z-index:90;opacity:0;visibility:hidden;transform:translateY(12px);transition:all .4s var(--ease)}
+.to-top.show{opacity:1;visibility:visible;transform:none}
+.to-top svg{width:18px;height:18px}
+
+/* REVEAL */
+.reveal{opacity:0;transform:translateY(34px);transition:opacity 1s var(--ease),transform 1s var(--ease)}
+.reveal.in{opacity:1;transform:none}
+.reveal.d1{transition-delay:.12s}.reveal.d2{transition-delay:.24s}.reveal.d3{transition-delay:.36s}
+
+/* RESPONSIVE */
+@media (max-width:980px){
+  .nav{position:fixed;inset:0;background:var(--cream);flex-direction:column;justify-content:center;gap:1.8rem;transform:translateX(100%);transition:transform .6s var(--ease);z-index:105;padding:2rem}
+  .nav.open{transform:none}
+  .nav a{font-size:.9rem}
+  .menu-toggle{display:block}
+  .hero-grid,.about-grid,.diff-grid,.contact-grid{grid-template-columns:1fr}
+  .hero-copy{text-align:center}
+  .hero-copy p{margin-inline:auto}
+  .hero-tags,.hero-actions{justify-content:center}
+  .hero{padding-top:110px}
+  .slider{width:min(360px,88%)}
+  .about-badge{right:10px}
+  .footer-grid{grid-template-columns:1fr 1fr}
+  .footer-grid>div:first-child{grid-column:1/-1}
+}
+@media (max-width:600px){
+  .checks{grid-template-columns:1fr}
+  .form-row{grid-template-columns:1fr}
+  .brand-text{font-size:1rem}
+  .brand-logo{height:50px}
+  .header.scrolled .brand-logo{height:44px}
+  .footer-grid{grid-template-columns:1fr}
+  .btn{width:100%}
+  .hero-actions .btn{width:auto;flex:1 1 200px}
+  .form .btn{width:100%}
+  .about-badge{position:relative;right:auto;bottom:auto;margin:-40px 16px 0;display:inline-block}
+  .about-media::before{display:none}
+}
+@media (prefers-reduced-motion:reduce){
+  *,*::before,*::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}
+  .reveal{opacity:1;transform:none}
+}
+</style>
+<base target="_blank">
+</head>
+<body>
+
+<!-- HEADER -->
+<header class="header" id="header">
+  <div class="container header-inner">
+    <a href="#inicio" class="brand" aria-label="Dra. Luciana Donadel - início">
+      <img class="brand-logo" src="https://i.ibb.co/N6dqnYTX/logomarca.jpg" alt="Logomarca Dra. Luciana Donadel">
+      <span class="brand-text">LUCIANA DONADEL<small>CIRURGIÃ-DENTISTA</small></span>
+    </a>
+    <nav class="nav" id="nav" aria-label="Menu principal">
+      <a href="#inicio">Início</a>
+      <a href="#sobre">Sobre</a>
+      <a href="#tratamentos">Tratamentos</a>
+      <a href="#galeria">Galeria</a>
+      <a href="#diferenciais">Diferenciais</a>
+      <a href="#contato" class="nav-cta">Agendar</a>
+    </nav>
+    <button class="menu-toggle" id="menuToggle" aria-label="Abrir menu" aria-expanded="false" aria-controls="nav">
+      <span></span><span></span><span></span>
+    </button>
+  </div>
+</header>
+
+<main>
+<!-- HERO -->
+<section class="hero" id="inicio">
+  <div class="container hero-grid">
+    <div class="hero-copy reveal">
+      <span class="eyebrow">Lages · Santa Catarina</span>
+      <h1 style="margin-top:1rem">Sorrisos com <em>delicadeza</em><br>e confiança</h1>
+      <p>Odontologia especializada, harmonização facial e odontopediatria em um ambiente acolhedor, pensado para o seu conforto e para resultados naturais que realçam a sua beleza.</p>
+      <div class="hero-tags">
+        <span>Odontologia Especializada</span>
+        <span>Harmonização Facial</span>
+        <span>Odontopediatria</span>
+      </div>
+      <div class="hero-actions">
+        <a href="#contato" class="btn btn-primary">Agendar avaliação</a>
+        <a href="#sobre" class="btn btn-ghost">Conheça a Dra.</a>
+      </div>
+    </div>
+
+    <div class="hero-wrap reveal d2">
+      <div class="hero-frame" aria-hidden="true"></div>
+      <div class="slider" id="slider" aria-roledescription="carrossel" aria-label="Fotos da Dra. Luciana Donadel">
+        <iframe width="100%" height="100%" src="https://www.youtube.com/embed/QO4hqErB328" title="Dra. Luciana Donadel - Cirurgiã-Dentista" frameborder="0" ?autoplay=1 allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+        
+        <div class="slide active">
+          <img src="https://www.youtube.com/shorts/QO4hqErB328" alt="Dra. Luciana Donadel, cirurgiã-dentista, em retrato elegante" loading="eager" onerror="this.parentNode.classList.add('fallback')">
+        </div>
+        <div class="slide">
+          <img src="image/donadel (8).jpg" alt="Dra. Luciana Donadel sorrindo em seu consultório" loading="lazy">
+        </div>
+        <div class="slide">
+          <img src="image/donadel (2).png" alt="Retrato da Dra. Luciana Donadel com look delicado" loading="lazy">
+        </div>
+        <div class="slide">
+          <img src="https://i.ibb.co/m5MH48GN/donadel-4.png" alt="Dra. Luciana Donadel apresentando seu trabalho com atenção aos detalhes" loading="lazy">
+        </div>
+        <button class="slider-arrow prev" aria-label="Foto anterior"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M15 18l-6-6 6-6"/></svg></button>
+        <button class="slider-arrow next" aria-label="Próxima foto"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M9 6l6 6-6 6"/></svg></button>
+        <div class="slider-dots" id="dots"></div>
+      </div>
+    </div>
+  </div>
+  <a href="#sobre" class="scroll-hint" aria-label="Rolar para a seção sobre">Role<span></span></a>
+</section>
+
+<!-- SOBRE -->
+<section class="section about" id="sobre">
+  <div class="container about-grid">
+    <div class="about-media reveal">
+      <div class="photo">
+        <img src="https://i.ibb.co/7t6FvSYC/donadel-1.jpg" alt="Dra. Luciana Donadel em seu consultório odontológico em Lages" loading="lazy">
+      </div>
+      <div class="about-badge">
+        <strong>+</strong>
+        <span>Dedicação em<br>cada detalhe</span>
+      </div>
+    </div>
+    <div class="about-copy reveal d1">
+      <span class="eyebrow left">Sobre a doutora</span>
+      <h2 class="title">Arte, ciência e <em>muito carinho</em></h2>
+      <p>Cirurgiã-dentista atuando em Lages/SC, a Dra. Luciana Donadel une técnica refinada e olhar estético para cuidar da saúde bucal e da harmonia do seu rosto. Cada atendimento é personalizado, com planejamento cuidadoso e comunicação transparente.</p>
+      <p>Na odontopediatria, dedica atenção especial às crianças, criando uma experiência leve e acolhedora desde as primeiras visitas.</p>
+      <ul class="checks">
+        <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M5 12.5l4.5 4.5L19 7"/></svg>Planejamento personalizado</li>
+        <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M5 12.5l4.5 4.5L19 7"/></svg>Resultados naturais</li>
+        <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M5 12.5l4.5 4.5L19 7"/></svg>Atendimento humanizado</li>
+        <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M5 12.5l4.5 4.5L19 7"/></svg>Tecnologia e biossegurança</li>
+      </ul>
+      <p class="signature">Luciana Donadel</p>
+    </div>
+  </div>
+</section>
+
+<!-- TRATAMENTOS -->
+<section class="section treat" id="tratamentos">
+  <div class="container">
+    <div class="treat-head reveal">
+      <span class="eyebrow">Especialidades</span>
+      <h2 class="title">Cuidados pensados para <em>você</em></h2>
+      <div class="divider"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1"><path d="M12 3c2 3 5 4 5 7.5S14.5 17 12 21c-2.5-4-5-5-5-8.5S10 6 12 3z"/></svg></div>
+      <p class="lead">Do sorriso à harmonia facial, cada tratamento é indicado com critério e executado com delicadeza.</p>
+    </div>
+
+    <div class="cards">
+      <article class="card reveal" data-card>
+        <div class="card-photo"><img src="https://i.ibb.co/mVybGBX1/donadel-1.jpg" alt="Consultório odontológico com ambiente acolhedor" loading="lazy"></div>
+        <div class="icon"><svg viewBox="0 0 24 24"><path d="M12 4c-2.5-1.5-6-1-7 2.5-.8 2.8.5 5.5 1.5 8 .8 2 1.2 5 2.7 5 1.7 0 1.6-3.3 2.8-3.3s1.1 3.3 2.8 3.3c1.5 0 1.9-3 2.7-5 1-2.5 2.3-5.2 1.5-8C18 3 14.5 2.5 12 4z"/></svg></div>
+        <h3>Odontologia Especializada</h3>
+        <p>Diagnóstico preciso e tratamentos restauradores, estéticos e preventivos.</p>
+        <div class="card-more"><ul><li>Restaurações estéticas</li><li>Clareamento dental</li><li>Lentes de contato</li><li>Reabilitação oral</li></ul></div>
+        <button class="toggle" aria-expanded="false">Saiba mais <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M6 9l6 6 6-6"/></svg></button>
+      </article>
+
+      <article class="card reveal d1" data-card>
+        <div class="card-photo"><img src="https://i.ibb.co/WLF65X2/donadel-2.jpg" alt="Procedimento de harmonização facial em ambiente clínico" loading="lazy"></div>
+        <div class="icon"><svg viewBox="0 0 24 24"><path d="M6 6c0-2 2-3 4-3 1 0 2 .5 3 1.5C14 3.5 15 3 16 3c2 0 3 1.5 3 3.5 0 4-2 7-4.5 9.5L12 19l-2.5-2.5C7 14 5 11 5 8.5"/><path d="M9 10.5c.5 2 2 3.5 3 3.5s2.5-1.5 3-3.5"/></svg></div>
+        <h3>Harmonização Facial</h3>
+        <p>Equilíbrio e naturalidade para realçar traços, respeitando a sua identidade.</p>
+        <div class="card-more"><ul><li>Avaliação facial completa</li><li>Protocolos personalizados</li><li>Resultados suaves e naturais</li><li>Acompanhamento pós-procedimento</li></ul></div>
+        <button class="toggle" aria-expanded="false">Saiba mais <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M6 9l6 6 6-6"/></svg></button>
+      </article>
+
+      <article class="card reveal d2" data-card>
+        <div class="card-photo"><img src="https://i.ibb.co/bRCMcXcN/donadel-3.jpg" alt="Criança sorrindo durante consulta odontopediátrica" loading="lazy"></div>
+        <div class="icon"><svg viewBox="0 0 24 24"><circle cx="12" cy="8" r="4"/><path d="M5 21c0-4 3-6 7-6s7 2 7 6"/><path d="M9.5 7.5h.01M14.5 7.5h.01"/></svg></div>
+        <h3>Odontopediatria</h3>
+        <p>Um primeiro contato leve e divertido, para construir uma relação saudável com o dentista.</p>
+        <div class="card-more"><ul><li>Primeira consulta infantil</li><li>Prevenção e orientação familiar</li><li>Tratamentos com ambiente lúdico</li><li>Acompanhamento do desenvolvimento</li></ul></div>
+        <button class="toggle" aria-expanded="false">Saiba mais <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M6 9l6 6 6-6"/></svg></button>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- GALERIA -->
+<section class="section gallery" id="galeria">
+  <div class="container">
+    <div class="gallery-head reveal">
+      <div>
+        <span class="eyebrow left">Galeria</span>
+        <h2 class="title">Um olhar sobre o <em>nosso espaço</em></h2>
+      </div>
+      <a href="#contato" class="btn btn-ghost">Quero conhecer</a>
+    </div>
+
+    <div class="masonry" id="masonry">
+      <button class="g-item wide reveal" data-src="https://i.ibb.co/bgmJCcmW/donadel02-1.jpg" data-alt="Registro do consultório da Dra. Luciana Donadel em Lages/SC"><img src="https://i.ibb.co/bgmJCcmW/donadel02-1.jpg" alt="Registro do consultório da Dra. Luciana Donadel em Lages/SC" loading="lazy"></button>
+      <button class="g-item tall reveal d1" data-src="https://i.ibb.co/7TT41zY/donadel02-2.jpg" data-alt="Atendimento odontopediátrico com carinho e atenção"><img src="https://i.ibb.co/7TT41zY/donadel02-2.jpg" alt="Atendimento odontopediátrico com carinho e atenção" loading="lazy"></button>
+      <button class="g-item tall reveal d2" data-src="https://i.ibb.co/ZR23SXnz/donadel02-3.jpg" data-alt="Cuidado odontológico personalizado em Lages/SC"><img src="https://i.ibb.co/ZR23SXnz/donadel02-3.jpg" alt="Cuidado odontológico personalizado em Lages/SC" loading="lazy"></button>
+      <button class="g-item tall reveal" data-src="https://i.ibb.co/gMYXgDXJ/donadel02-4.jpg" data-alt="Atendimento em harmonização facial"><img src="https://i.ibb.co/gMYXgDXJ/donadel02-4.jpg" alt="Atendimento em harmonização facial" loading="lazy"></button>
+      <button class="g-item tall reveal d1" data-src="https://i.ibb.co/sJFbSr1k/donadel02-5.jpg" data-alt="Consulta odontológica no consultório da Dra. Luciana"><img src="https://i.ibb.co/sJFbSr1k/donadel02-5.jpg" alt="Consulta odontológica no consultório da Dra. Luciana" loading="lazy"></button>
+      <button class="g-item sq reveal d2" data-src="https://i.ibb.co/y2Qbc13/donadel02-6.jpg" data-alt="Sorriso saudável resultado do cuidado odontológico"><img src="https://i.ibb.co/y2Qbc13/donadel02-6.jpg" alt="Sorriso saudável resultado do cuidado odontológico" loading="lazy"></button>
+      <button class="g-item tall reveal" data-src="https://i.ibb.co/KpLJvhM2/donadel02-7.jpg" data-alt="Dra. Luciana Donadel em atendimento especializado"><img src="https://i.ibb.co/KpLJvhM2/donadel02-7.jpg" alt="Dra. Luciana Donadel em atendimento especializado" loading="lazy"></button>
+      <button class="g-item tall reveal d1" data-src="https://i.ibb.co/Q3yv1tK8/donadel02-8.jpg" data-alt="Odontopediatria com ambiente acolhedor para crianças"><img src="https://i.ibb.co/Q3yv1tK8/donadel02-8.jpg" alt="Odontopediatria com ambiente acolhedor para crianças" loading="lazy"></button>
+      <button class="g-item tall reveal d2" data-src="https://i.ibb.co/d4325RbP/donadel02-9.jpg" data-alt="Cuidado odontopediátrico com delicadeza"><img src="https://i.ibb.co/d4325RbP/donadel02-9.jpg" alt="Cuidado odontopediátrico com delicadeza" loading="lazy"></button>
+      <button class="g-item tall reveal" data-src="https://i.ibb.co/zVzV1xpt/donadel02-10.jpg" data-alt="Atendimento humanizado no consultório"><img src="https://i.ibb.co/zVzV1xpt/donadel02-10.jpg" alt="Atendimento humanizado no consultório" loading="lazy"></button>
+      <button class="g-item tall reveal d1" data-src="https://i.ibb.co/QFB5rpJ3/donadel02-11.jpg" data-alt="Odontologia estética e funcional"><img src="https://i.ibb.co/QFB5rpJ3/donadel02-11.jpg" alt="Odontologia estética e funcional" loading="lazy"></button>
+      <button class="g-item sq reveal d2" data-src="https://i.ibb.co/39CqL3xZ/donadel02-16.jpg" data-alt="Sorriso natural e saudável"><img src="https://i.ibb.co/39CqL3xZ/donadel02-16.jpg" alt="Sorriso natural e saudável" loading="lazy"></button>
+      <button class="g-item tall reveal" data-src="https://i.ibb.co/FLSB4Ghn/donadel02-17.jpg" data-alt="Harmonização facial com resultado natural"><img src="https://i.ibb.co/FLSB4Ghn/donadel02-17.jpg" alt="Harmonização facial com resultado natural" loading="lazy"></button>
+      <button class="g-item tall reveal d1" data-src="https://i.ibb.co/vCt3S5VJ/donadel02-18.jpg" data-alt="Avaliação odontológica detalhada"><img src="https://i.ibb.co/vCt3S5VJ/donadel02-18.jpg" alt="Avaliação odontológica detalhada" loading="lazy"></button>
+      <button class="g-item tall reveal d2" data-src="https://i.ibb.co/twMVfJ2f/donadel02-19.jpg" data-alt="Tratamento odontológico personalizado"><img src="https://i.ibb.co/twMVfJ2f/donadel02-19.jpg" alt="Tratamento odontológico personalizado" loading="lazy"></button>
+      <button class="g-item tall reveal" data-src="https://i.ibb.co/JF5S9y9V/donadel02-20.jpg" data-alt="Orientações de saúde bucal"><img src="https://i.ibb.co/JF5S9y9V/donadel02-20.jpg" alt="Orientações de saúde bucal" loading="lazy"></button>
+      <button class="g-item sq reveal d1" data-src="https://i.ibb.co/1Y5Vc8Y2/donadel02-24.jpg" data-alt="Sorriso harmonioso em Lages/SC"><img src="https://i.ibb.co/1Y5Vc8Y2/donadel02-24.jpg" alt="Sorriso harmonioso em Lages/SC" loading="lazy"></button>
+      <button class="g-item tall reveal d2" data-src="https://i.ibb.co/XfvbR2Fm/donadel02-25.jpg" data-alt="Cuidado com a saúde bucal da família"><img src="https://i.ibb.co/XfvbR2Fm/donadel02-25.jpg" alt="Cuidado com a saúde bucal da família" loading="lazy"></button>
+      <button class="g-item tall reveal" data-src="https://i.ibb.co/SDwd0481/donadel02-26.jpg" data-alt="Consulta odontológica preventiva"><img src="https://i.ibb.co/SDwd0481/donadel02-26.jpg" alt="Consulta odontológica preventiva" loading="lazy"></button>
+      <button class="g-item tall reveal d1" data-src="https://i.ibb.co/27t3Fdmw/donadel02-27.jpg" data-alt="Atendimento odontopediátrico gentil"><img src="https://i.ibb.co/27t3Fdmw/donadel02-27.jpg" alt="Atendimento odontopediátrico gentil" loading="lazy"></button>
+      <button class="g-item tall reveal d2" data-src="https://i.ibb.co/ccpqQ3Ns/donadel02-28.jpg" data-alt="Odontologia com tecnologia e conforto"><img src="https://i.ibb.co/ccpqQ3Ns/donadel02-28.jpg" alt="Odontologia com tecnologia e conforto" loading="lazy"></button>
+      <button class="g-item tall reveal" data-src="https://i.ibb.co/Y4YnfJGN/donadel02-29.jpg" data-alt="Resultado de tratamento odontológico especializado"><img src="https://i.ibb.co/Y4YnfJGN/donadel02-29.jpg" alt="Resultado de tratamento odontológico especializado" loading="lazy"></button>
+    </div>
+  </div>
+</section>
+
+<!-- DIFERENCIAIS + FAQ -->
+<section class="section diff" id="diferenciais">
+  <div class="container diff-grid">
+    <div class="reveal">
+      <span class="eyebrow left">Diferenciais</span>
+      <h2 class="title">Cuidado em <em>cada etapa</em></h2>
+      <p class="lead" style="color:#FBF1E8">Um atendimento pensado para trazer tranquilidade, clareza e resultados que você sente no dia a dia.</p>
+      <div class="pillars">
+        <div class="pillar">
+          <svg viewBox="0 0 24 24" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3l8 3v6c0 4.5-3.5 8-8 9-4.5-1-8-4.5-8-9V6l8-3z"/><path d="M9 12l2 2 4-4"/></svg>
+          <div><h4>Biossegurança rigorosa</h4><p>Protocolos atualizados e materiais de qualidade em todos os atendimentos.</p></div>
+        </div>
+        <div class="pillar">
+          <svg viewBox="0 0 24 24" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="8"/><path d="M12 8v4l3 2"/></svg>
+          <div><h4>Horários cuidadosos</h4><p>Agenda com tempo suficiente para você ser atendida sem pressa.</p></div>
+        </div>
+        <div class="pillar">
+          <svg viewBox="0 0 24 24" stroke-linecap="round" stroke-linejoin="round"><path d="M12 21s-7-6.2-7-11.5A7 7 0 0 1 19 9.5C19 14.8 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.5"/></svg>
+          <div><h4>Atendimento em Lages/SC</h4><p>Cuidado de excelência, perto de você, com um ambiente elegante e acolhedor.</p></div>
+        </div>
+      </div>
+    </div>
+
+    <div class="reveal d1">
+      <span class="eyebrow left" style="margin-top:.5rem">Dúvidas frequentes</span>
+      <div class="faq" style="margin-top:1.4rem" id="faq">
+        <div class="faq-item open">
+          <button class="faq-q" aria-expanded="true">Preciso agendar uma avaliação? <i></i></button>
+          <div class="faq-a"><div><p>Sim. Recomendamos agendar com antecedência para garantir o horário e receber uma avaliação completa, sem pressa.</p></div></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">A partir de que idade a criança pode ir ao dentista? <i></i></button>
+          <div class="faq-a"><div><p>A recomendação é que a primeira consulta aconteça por volta de 1 ano de idade ou logo após a erupção do primeiro dente, para orientação e prevenção.</p></div></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">A harmonização facial é um procedimento natural? <i></i></button>
+          <div class="faq-a"><div><p>Nosso foco é a naturalidade. Cada plano é individual e começa com uma avaliação para respeitar suas proporções e expectativas.</p></div></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">Vocês atendem convênios? <i></i></button>
+          <div class="faq-a"><div><p>Consulte nossa equipe pelo WhatsApp ou pelo formulário de contato para informações atualizadas sobre formas de atendimento.</p></div></div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- CONTATO -->
+<section class="section contact" id="contato">
+  <div class="container contact-grid">
+    <div class="reveal">
+      <span class="eyebrow left">Contato</span>
+      <h2 class="title">Vamos cuidar do <em>seu sorriso?</em></h2>
+      <p class="lead">Envie uma mensagem e nossa equipe retorna para confirmar o melhor horário para você.</p>
+      <ul class="info-list">
+        <li>
+          <span class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 21s-7-6.2-7-11.5A7 7 0 0 1 19 9.5C19 14.8 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.5"/></svg></span>
+          <div><strong>Localização</strong><span>Lages · Santa Catarina</span></div>
+        </li>
+        <li>
+          <span class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 14c0-2 1-3 2-3s1 1 1 2v2c0 1 1 2 2 2s2-1 2-3V9c0-1 .5-2 1.5-2S15 8 15 9v4c0 2 1 3 2 3s2-1 2-3"/></svg></span>
+          <div><strong>Odontologia</strong><span>Especializada, Harmonização e Odontopediatria</span></div>
+        </li>
+        <li>
+          <span class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2z"/></svg></span>
+          <div><strong>WhatsApp</strong><a href="https://wa.me/5549988112332" target="_blank" rel="noopener"><span>(49) 988112332</span></a></div>
+        </li>
+      </ul>
+    </div>
+
+    <form class="form reveal d1" id="contactForm" novalidate>
+      <div class="form-row">
+        <div class="field">
+          <label for="nome">Nome completo</label>
+          <input id="nome" name="nome" type="text" autocomplete="name" placeholder="Seu nome" required>
+          <span class="err">Informe seu nome com pelo menos 3 letras.</span>
+        </div>
+        <div class="field">
+          <label for="tel">WhatsApp</label>
+          <input id="tel" name="tel" type="tel" autocomplete="tel" placeholder="(49) 988112332" required>
+          <span class="err">Informe um telefone válido com DDD.</span>
+        </div>
+      </div>
+      <div class="form-row">
+        <div class="field">
+          <label for="email">E-mail</label>
+          <input id="email" name="email" type="email" autocomplete="email" placeholder="seuemail@exemplo.com">
+          <span class="err">Informe um e-mail válido.</span>
+        </div>
+        <div class="field">
+          <label for="servico">Interesse</label>
+          <select id="servico" name="servico">
+            <option value="Odontologia especializada">Odontologia especializada</option>
+            <option value="Harmonização facial">Harmonização facial</option>
+            <option value="Odontopediatria">Odontopediatria</option>
+            <option value="Outro / não sei ainda">Outro / não sei ainda</option>
+          </select>
+        </div>
+      </div>
+      <div class="field">
+        <label for="msg">Mensagem</label>
+        <textarea id="msg" name="msg" placeholder="Conte um pouco sobre o que você procura"></textarea>
+      </div>
+      <button type="submit" class="btn btn-primary">Enviar mensagem</button>
+      <p class="form-note">Ao enviar, você será direcionada ao WhatsApp com os seus dados preenchidos.</p>
+      <div class="form-success" id="formSuccess" role="status">Obrigada! Sua mensagem está pronta para envio no WhatsApp.</div>
+    </form>
+  </div>
+</section>
+</main>
+
+<!-- FOOTER -->
+<footer class="footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div>
+        <a href="#inicio" class="brand">
+          <img class="brand-logo" src="https://i.ibb.co/N6dqnYTX/logomarca.jpg" alt="Logomarca Dra. Luciana Donadel">
+          <span class="brand-text">LUCIANA DONADEL<small>CIRURGIÃ-DENTISTA</small></span>
+        </a>
+        <p>Odontologia especializada, harmonização facial e odontopediatria com delicadeza, técnica e confiança em Lages/SC.</p>
+        <div class="socials">
+          <a href="#" aria-label="Instagram"><svg viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r=".6"/></svg></a>
+          <a href="https://wa.me/5549988112332" target="_blank" rel="noopener" aria-label="WhatsApp"><svg viewBox="0 0 24 24"><path d="M4 20l1.2-4A8 8 0 1 1 8 18.8L4 20z"/></svg></a>
+        </div>
+      </div>
+      <div>
+        <h5>Navegação</h5>
+        <ul>
+          <li><a href="#sobre">Sobre a doutora</a></li>
+          <li><a href="#tratamentos">Tratamentos</a></li>
+          <li><a href="#galeria">Galeria</a></li>
+          <li><a href="#diferenciais">Dúvidas frequentes</a></li>
+          <li><a href="#contato">Agendamento</a></li>
+        </ul>
+      </div>
+      <div>
+        <h5>Atendimento</h5>
+        <ul>
+          <li>Lages · Santa Catarina</li>
+          <li>Seg. a Sex. · 8h às 18h</li>
+          <li><a href="https://wa.me/5549988112332" target="_blank" rel="noopener">(49) 988112332</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="copy">
+      <span>© <span id="year"></span> Dra. Luciana Donadel · Todos os direitos reservados</span>
+      <span>Cirurgiã-dentista · CRO/SC</span>
+    </div>
+  </div>
+</footer>
+
+<a href="https://wa.me/5549988112332" class="wa-float" target="_blank" rel="noopener" aria-label="Fale conosco pelo WhatsApp">
+  <svg viewBox="0 0 24 24"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm0 18.2a8.2 8.2 0 0 1-4.2-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8s-.4-.1-.6.1-.7.8-.8 1-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.3-.4.2-.4.7-1.3.1-.2 0-.3 0-.5l-.8-1.9c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.8 11.8 11.8 0 0 0 4.5 4c1.7.7 2.3.8 3.1.7a2.7 2.7 0 0 0 1.8-1.3 2.2 2.2 0 0 0 .2-1.3c0-.1-.2-.2-.4-.3z"/></svg>
+</a>
+<button class="to-top" id="toTop" aria-label="Voltar ao topo"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M6 15l6-6 6 6"/></svg></button>
+
+<!-- LIGHTBOX -->
+<div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-label="Visualização de imagem" aria-hidden="true">
+  <button class="lb-btn lb-close" aria-label="Fechar"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M6 6l12 12M18 6L6 18"/></svg></button>
+  <button class="lb-btn lb-prev" aria-label="Anterior"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M15 18l-6-6 6-6"/></svg></button>
+  <img id="lbImg" src="" alt="">
+  <button class="lb-btn lb-next" aria-label="Próxima"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M9 6l6 6-6 6"/></svg></button>
+</div>
+
+<script>
+(function(){
+  const $ = (s, c=document) => c.querySelector(s);
+  const $$ = (s, c=document) => Array.from(c.querySelectorAll(s));
+
+  /* Ano no rodapé */
+  $('#year').textContent = new Date().getFullYear();
+
+  /* Header ao rolar + botão topo */
+  const header = $('#header'), toTop = $('#toTop');
+  const onScroll = () => {
+    const y = window.scrollY;
+    header.classList.toggle('scrolled', y > 40);
+    toTop.classList.toggle('show', y > 600);
+  };
+  window.addEventListener('scroll', onScroll, {passive:true});
+  onScroll();
+  toTop.addEventListener('click', () => window.scrollTo({top:0, behavior:'smooth'}));
+
+  /* Menu mobile */
+  const menuBtn = $('#menuToggle'), nav = $('#nav');
+  const setMenu = open => {
+    nav.classList.toggle('open', open);
+    menuBtn.setAttribute('aria-expanded', open);
+    menuBtn.setAttribute('aria-label', open ? 'Fechar menu' : 'Abrir menu');
+    document.body.style.overflow = open ? 'hidden' : '';
+  };
+  menuBtn.addEventListener('click', () => setMenu(menuBtn.getAttribute('aria-expanded') !== 'true'));
+  $$('#nav a').forEach(a => a.addEventListener('click', () => setMenu(false)));
+  document.addEventListener('keydown', e => { if (e.key === 'Escape') setMenu(false); });
+
+  /* Link ativo conforme a seção visível */
+  const navLinks = $$('#nav a:not(.nav-cta)');
+  const sections = navLinks.map(a => $(a.getAttribute('href')));
+  const spy = new IntersectionObserver(entries => {
+    entries.forEach(en => {
+      if (en.isIntersecting) {
+        navLinks.forEach(a => a.classList.toggle('active', a.getAttribute('href') === '#' + en.target.id));
+      }
+    });
+  }, {rootMargin:'-45% 0px -50% 0px'});
+  sections.forEach(s => s && spy.observe(s));
+
+  /* Animações de entrada */
+  const reveals = $$('.reveal');
+  const revealIO = new IntersectionObserver((entries, obs) => {
+    entries.forEach(en => {
+      if (en.isIntersecting) { en.target.classList.add('in'); obs.unobserve(en.target); }
+    });
+  }, {threshold:.12, rootMargin:'0px 0px -40px 0px'});
+  reveals.forEach(el => revealIO.observe(el));
+
+  /* Carrossel do hero */
+  const slider = $('#slider');
+  const slides = $$('.slide', slider);
+  const dotsWrap = $('#dots');
+  let current = 0, timer = null, startX = null;
+  slides.forEach((_, i) => {
+    const b = document.createElement('button');
+    b.setAttribute('aria-label', 'Ir para foto ' + (i + 1));
+    b.addEventListener('click', () => go(i, true));
+    dotsWrap.appendChild(b);
+  });
+  const dots = $$('button', dotsWrap);
+  function go(i, user){
+    slides[current].classList.remove('active');
+    dots[current].classList.remove('active');
+    current = (i + slides.length) % slides.length;
+    slides[current].classList.add('active');
+    dots[current].classList.add('active');
+    if (user) restart();
+  }
+  function restart(){
+    clearInterval(timer);
+    timer = setInterval(() => go(current + 1), 5500);
+  }
+  $('.slider-arrow.prev', slider).addEventListener('click', () => go(current - 1, true));
+  $('.slider-arrow.next', slider).addEventListener('click', () => go(current + 1, true));
+  slider.addEventListener('mouseenter', () => clearInterval(timer));
+  slider.addEventListener('mouseleave', restart);
+  slider.addEventListener('focusin', () => clearInterval(timer));
+  slider.addEventListener('focusout', restart);
+  slider.addEventListener('touchstart', e => { startX = e.touches[0].clientX; clearInterval(timer); }, {passive:true});
+  slider.addEventListener('touchend', e => {
+    if (startX === null) return;
+    const dx = e.changedTouches[0].clientX - startX;
+    if (Math.abs(dx) > 40) go(current + (dx < 0 ? 1 : -1));
+    startX = null; restart();
+  });
+  slider.addEventListener('keydown', e => {
+    if (e.key === 'ArrowRight') go(current + 1, true);
+    if (e.key === 'ArrowLeft') go(current - 1, true);
+  });
+  slider.setAttribute('tabindex', '0');
+  go(0);
+  restart();
+  // Fallback de imagem quebrada no slider
+  $$('img', slider).forEach(img => img.addEventListener('error', () => {
+    img.style.opacity = '0';
+  }));
+
+  /* Cards de tratamento: expandir/recolher */
+  $$('[data-card]').forEach(card => {
+    const btn = $('.toggle', card);
+    btn.addEventListener('click', () => {
+      const open = card.classList.toggle('open');
+      btn.setAttribute('aria-expanded', open);
+      btn.firstChild.textContent = open ? 'Fechar ' : 'Saiba mais ';
+    });
+  });
+
+  /* FAQ acordeão */
+  $$('#faq .faq-item').forEach(item => {
+    const q = $('.faq-q', item);
+    q.addEventListener('click', () => {
+      const open = !item.classList.contains('open');
+      $$('#faq .faq-item').forEach(i => {
+        i.classList.remove('open');
+        $('.faq-q', i).setAttribute('aria-expanded', 'false');
+      });
+      if (open) {
+        item.classList.add('open');
+        q.setAttribute('aria-expanded', 'true');
+      }
+    });
+  });
+
+  /* Lightbox da galeria */
+  const lb = $('#lightbox'), lbImg = $('#lbImg');
+  const items = $$('#masonry .g-item');
+  let idx = 0;
+  function showLb(i){
+    idx = (i + items.length) % items.length;
+    lbImg.src = items[idx].dataset.src;
+    lbImg.alt = items[idx].dataset.alt;
+  }
+  function openLb(i){
+    showLb(i);
+    lb.classList.add('open');
+    lb.setAttribute('aria-hidden', 'false');
+    document.body.style.overflow = 'hidden';
+    $('.lb-close', lb).focus();
+  }
+  function closeLb(){
+    lb.classList.remove('open');
+    lb.setAttribute('aria-hidden', 'true');
+    document.body.style.overflow = '';
+  }
+  items.forEach((it, i) => it.addEventListener('click', () => openLb(i)));
+  $('.lb-close', lb).addEventListener('click', closeLb);
+  $('.lb-prev', lb).addEventListener('click', () => showLb(idx - 1));
+  $('.lb-next', lb).addEventListener('click', () => showLb(idx + 1));
+  lb.addEventListener('click', e => { if (e.target === lb) closeLb(); });
+  document.addEventListener('keydown', e => {
+    if (!lb.classList.contains('open')) return;
+    if (e.key === 'Escape') closeLb();
+    if (e.key === 'ArrowRight') showLb(idx + 1);
+    if (e.key === 'ArrowLeft') showLb(idx - 1);
+  });
+  // Lightbox swipe no mobile
+  let lbX = null;
+  lb.addEventListener('touchstart', e => { lbX = e.touches[0].clientX; }, {passive:true});
+  lb.addEventListener('touchend', e => {
+    if (lbX === null) return;
+    const dx = e.changedTouches[0].clientX - lbX;
+    if (Math.abs(dx) > 50) showLb(idx + (dx < 0 ? 1 : -1));
+    lbX = null;
+  });
+
+  /* Formulário com validação e envio via WhatsApp */
+  const form = $('#contactForm');
+  const rules = {
+    nome: v => v.trim().length >= 3,
+    tel: v => v.replace(/\D/g, '').length >= 10,
+    email: v => v.trim() === '' || /^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(v.trim())
+  };
+  function validateField(input){
+    const field = input.closest('.field');
+    const rule = rules[input.name];
+    const ok = rule ? rule(input.value) : true;
+    field.classList.toggle('invalid', !ok);
+    input.setAttribute('aria-invalid', !ok);
+    return ok;
+  }
+  $$('input', form).forEach(inp => {
+    inp.addEventListener('blur', () => { if (rules[inp.name]) validateField(inp); });
+    inp.addEventListener('input', () => { if (inp.closest('.field').classList.contains('invalid')) validateField(inp); });
+  });
+  const tel = $('#tel');
+  tel.addEventListener('input', () => {
+    let d = tel.value.replace(/\D/g, '').slice(0, 11);
+    if (d.length > 6) tel.value = `(${d.slice(0,2)}) ${d.slice(2,7)}-${d.slice(7)}`;
+    else if (d.length > 2) tel.value = `(${d.slice(0,2)}) ${d.slice(2)}`;
+    else tel.value = d;
+  });
+  form.addEventListener('submit', e => {
+    e.preventDefault();
+    const inputs = $$('input[name]', form);
+    const valid = inputs.map(validateField).every(Boolean);
+    if (!valid) {
+      const firstBad = inputs.find(i => i.closest('.field').classList.contains('invalid'));
+      if (firstBad) firstBad.focus();
+      return;
+    }
+    const data = new FormData(form);
+    const text = [
+      'Olá, Dra. Luciana! Meu nome é ' + data.get('nome') + '.',
+      'Telefone: ' + data.get('tel'),
+      data.get('email') ? 'E-mail: ' + data.get('email') : null,
+      'Interesse: ' + data.get('servico'),
+      data.get('msg') ? 'Mensagem: ' + data.get('msg') : null
+    ].filter(Boolean).join('\n');
+    $('#formSuccess').classList.add('show');
+    window.open('https://wa.me/5549988112332?text=' + encodeURIComponent(text), '_blank', 'noopener');
+    form.reset();
+    setTimeout(() => $('#formSuccess').classList.remove('show'), 6000);
+  });
+})();
+</script>
+</body>
+</html>
